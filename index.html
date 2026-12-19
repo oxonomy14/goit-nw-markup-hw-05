@@ -571,25 +571,48 @@
               </li>
             </ul>
           </div>
+          <div class="footer-subscribe-wrapper">
+            <p class="footer-subscribe-title">Subscribe</p>
+            <form class="footer-subscribe-form">
+              <input
+                class="footer-subscribe-email"
+                type="email"
+                name="email"
+                required
+                placeholder="E-mail"
+              />
+              <button type="submit" class="footer-subscribe-btn">
+                <span>Subscribe</span>
+                <svg width="24" height="24" class="footer-subscribe-btn-icon">
+                  <use href="./images/icons.svg#icon-send" />
+                </svg>
+              </button>
+            </form>
+          </div>
         </div>
       </div>
     </footer>
-    <div class="modal-overlay is-open">
+    <div class="modal-overlay">
       <div class="modal">
         <button class="modal-icon-close-wrapper" type="button">
           <svg class="modal-icon-close" width="8" height="8">
             <use href="./images/icons.svg#icon-close"></use>
           </svg>
         </button>
-        <p class="modal-header">
+        <h2 class="modal-header">
           Leave your contacts and we will call you back
-        </p>
+        </h2>
         <form class="modal-form">
-          <label for="username" class="modal-form-label">
-            Name
+          <div class="modal-form-field">
+            <label for="username" class="modal-form-label"> Name </label>
             <div class="modal-form-input-wrapper">
               <div class="modal-form-icon-wrapper">
-                <svg class="modal-form-icon" width="12" height="12">
+                <svg
+                  class="modal-form-icon"
+                  width="12"
+                  height="12"
+                  aria-hidden="true"
+                >
                   <use href="./images/icons.svg#icon-username"></use>
                 </svg>
               </div>
@@ -598,14 +621,21 @@
                 name="username"
                 id="username"
                 class="modal-form-input"
+                required
               />
             </div>
-          </label>
-          <label for="phone" class="modal-form-label"
-            >Phone
+          </div>
+          <div class="modal-form-field">
+            <label for="phone" class="modal-form-label">Phone </label>
+
             <div class="modal-form-input-wrapper">
               <div class="modal-form-icon-wrapper">
-                <svg class="modal-form-icon" width="12" height="12">
+                <svg
+                  class="modal-form-icon"
+                  width="12"
+                  height="12"
+                  aria-hidden="true"
+                >
                   <use href="./images/icons.svg#icon-phone"></use>
                 </svg>
               </div>
@@ -616,8 +646,73 @@
                 class="modal-form-input"
               />
             </div>
-          </label>
-          <button type="submit">Send</button>
+          </div>
+          <div class="modal-form-field">
+            <label for="email" class="modal-form-label">Email </label>
+            <div class="modal-form-input-wrapper">
+              <div class="modal-form-icon-wrapper">
+                <svg
+                  class="modal-form-icon"
+                  width="12"
+                  height="12"
+                  aria-hidden="true"
+                >
+                  <use href="./images/icons.svg#icon-email"></use>
+                </svg>
+              </div>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                class="modal-form-input"
+                required
+              />
+            </div>
+          </div>
+          <div class="modal-form-field">
+            <label for="comment" class="modal-form-label">Comment </label>
+
+            <textarea
+              name="comment"
+              id="comment"
+              class="modal-form-comment"
+              placeholder="Text input"
+            ></textarea>
+          </div>
+          <div class="modal-form-agree-wrapper">
+            <input
+              type="checkbox"
+              name="agree"
+              id="agree"
+              class="modal-form-agree"
+              required
+            />
+            <label for="agree" class="modal-form-label-agree">
+              <span class="modal-form-agree-custom">
+                <svg
+                  width="16"
+                  height="16"
+                  class="modal-form-icon-check"
+                  aria-hidden="true"
+                >
+                  <use href="./images/icons.svg#icon-check"></use>
+                </svg>
+              </span>
+              <span class="modal-form-label-description"
+                >I accept the terms and conditions of the
+                <a href="#">Privacy Policy</a></span
+              >
+            </label>
+          </div>
+          <div class="modal-form-btn-wrapper">
+            <button
+              type="submit"
+              class="modal-form-btn"
+              aria-label="Close modal"
+            >
+              Send
+            </button>
+          </div>
         </form>
       </div>
     </div>
