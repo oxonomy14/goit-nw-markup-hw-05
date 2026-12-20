@@ -75,8 +75,7 @@
   background-color: #31d0aa;
 }
 
-.footer-subscribe-wrapper {
-}
+.footer-subscribe-wrapper {}
 
 .footer-subscribe-title {
   font-weight: 500;
@@ -98,6 +97,7 @@
   border-radius: 4px;
   padding: 12px 16px;
   width: 264px;
+  height: 40px;
   background-color: transparent;
   font-family: inherit;
   font-weight: 400;
