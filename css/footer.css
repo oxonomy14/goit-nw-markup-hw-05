@@ -36,7 +36,7 @@
 }
 
 .footer-social-wrapper {
-  margin-right: 83px;
+  /*   margin-right: 83px; */
 }
 
 .footer-social-list {
@@ -75,7 +75,9 @@
   background-color: #31d0aa;
 }
 
-.footer-subscribe-wrapper {}
+.footer-subscribe-wrapper {
+  margin-left: auto;
+}
 
 .footer-subscribe-title {
   font-weight: 500;
